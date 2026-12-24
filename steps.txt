@@ -1,0 +1,30 @@
+npm init -y 
+then src ---
+
+create app inside src -- invoke express
+create server inside src -- your server will be listened from here 
+
+
+process.exit(1)
+
+
+// schema creation
+    userSchema -- see about email regex
+
+after user.model.schema 
+
+we create auth routes with controllers 
+
+in userschema user.model.js async and next problem 
+same in userscehma this password false 
+// in auth checking for password and email but no password is coming due to false 
+
+
+-- correcting error 
+
+then nodemialer setup 
+
+
+
+// then creating account.model.js 
+// compound index on this model 
